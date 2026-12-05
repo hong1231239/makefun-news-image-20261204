@@ -41,3 +41,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 Two runs write byte-identical files.
+
+## Verification
+
+The entry was checked by running it twice into separate output folders and
+comparing the two outputs byte for byte; they matched. The picture is a
+single square PNG, well inside the size cap, and the page was eyeballed for
+overflowing or overlapping text before submitting.
